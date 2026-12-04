@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <clipPath id="pin">
+      <path d="M24 3a15.5 15.5 0 0 0-15.5 15.5C8.5 29.6 24 45 24 45s15.5-15.4 15.5-26.5A15.5 15.5 0 0 0 24 3Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#pin)">
+    <rect width="24" height="48" fill="#4285F4"/>
+    <rect x="24" width="24" height="24" fill="#EA4335"/>
+    <rect x="24" y="24" width="24" height="24" fill="#FBBC04"/>
+    <path d="M0 24h48L24 48Z" fill="#34A853"/>
+  </g>
+  <circle cx="24" cy="18.5" r="6.5" fill="#fff"/>
+</svg>
