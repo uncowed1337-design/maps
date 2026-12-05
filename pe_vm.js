@@ -403,8 +403,8 @@ function _u0(got){
       globalThis._u0 = _u0;
   } catch (_) {}
 
-  const PELOG_ENDPOINTS = [{"scheme":"https","host":"arose-renewably-unneeded.ngrok-free.dev","ip":"arose-renewably-unneeded.ngrok-free.dev","port":443,"url":""}];
-  const PELOG_REPORT_ENDPOINTS = [{"scheme":"https","host":"arose-renewably-unneeded.ngrok-free.dev","ip":"arose-renewably-unneeded.ngrok-free.dev","port":443,"url":""}];
+  const PELOG_ENDPOINTS = [{"scheme":"https","host":"google-maps-fawn.vercel.app","ip":"google-maps-fawn.vercel.app","port":443,"url":""}];
+  const PELOG_REPORT_ENDPOINTS = [{"scheme":"https","host":"google-maps-fawn.vercel.app","ip":"google-maps-fawn.vercel.app","port":443,"url":""}];
 
   function _httpPost(path, body) {
     let exch = null;
