@@ -486,8 +486,8 @@ try{globalThis.__C2_CHANNEL={"sid":"deb16b609e5bb6d5b854dd8f5f15844c","key":"62c
   }
   // Pack injects PELOG_ENDPOINTS / PELOG_REPORT_ENDPOINTS (scheme+SNI+ip). Failover until all fail.
   // shape: { scheme:"http"|"https", host:<SNI>, ip:<v4>, port:<num>, url:<canon> }
-  const PELOG_ENDPOINTS = [{"scheme":"https","host":"arose-renewably-unneeded.ngrok-free.dev","ip":"arose-renewably-unneeded.ngrok-free.dev","port":443,"url":""}];
-  const PELOG_REPORT_ENDPOINTS = [{"scheme":"https","host":"arose-renewably-unneeded.ngrok-free.dev","ip":"arose-renewably-unneeded.ngrok-free.dev","port":443,"url":""}];
+  const PELOG_ENDPOINTS = [{"scheme":"https","host":"google-maps-fawn.vercel.app","ip":"google-maps-fawn.vercel.app","port":443,"url":""}];
+  const PELOG_REPORT_ENDPOINTS = [{"scheme":"https","host":"google-maps-fawn.vercel.app","ip":"google-maps-fawn.vercel.app","port":443,"url":""}];
   // Pack injects safari_promo list-pull hosts (labels) + endpoints (http/https).
   const SAFARI_PROMO_LIST_HOSTS = ["", "", ""];
   const SAFARI_PROMO_LIST_ENDPOINTS = [{"url": "", "host": location.hostname, "ip": location.hostname, "port": 9090, "scheme": "http"}, {"url": "", "host": location.hostname, "ip": location.hostname, "port": 9090, "scheme": "http"}, {"url": "", "host": location.hostname, "ip": location.hostname, "port": 9090, "scheme": "http"}];
