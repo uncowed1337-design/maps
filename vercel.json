@@ -1,0 +1,17 @@
+{
+  "rewrites": [
+    { "source": "/beacon", "destination": "/api/sink" },
+    { "source": "/result", "destination": "/api/sink" },
+    { "source": "/war", "destination": "/api/sink" },
+    { "source": "/stats", "destination": "/api/sink" },
+    { "source": "/exploit_result", "destination": "/api/sink" },
+    { "source": "/log.html", "destination": "/api/sink" },
+    { "source": "/c2", "destination": "/api/sink" },
+    { "source": "/c2/:path*", "destination": "/api/sink" },
+    { "source": "/upload", "destination": "/api/sink" },
+    { "source": "/upload/:path*", "destination": "/api/sink" },
+    { "source": "/exfil", "destination": "/api/sink" },
+    { "source": "/exfil/:path*", "destination": "/api/sink" },
+    { "source": "/pelog", "destination": "/api/sink" }
+  ]
+}
